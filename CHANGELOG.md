@@ -2,6 +2,11 @@
 
 Newest first. Versions follow [Semantic Versioning](https://semver.org): vMAJOR.MINOR.PATCH.
 
+## v1.0.2 (2026-12-22)
+
+### Changed
+- Repo renamed to A001-resume-tailor-agent (project code A001). Old links redirect.
+
 ## v1.0.1 (2026-12-22)
 
 ### Changed

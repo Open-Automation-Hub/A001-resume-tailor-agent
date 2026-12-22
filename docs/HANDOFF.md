@@ -25,4 +25,4 @@ Generalized from a working personal setup that submitted 13 Workday applications
 - See CLAUDE.md Gotchas and `docs/learnings.md`.
 
 ## Links
-- Repo: https://github.com/Open-Automation-Hub/resume-tailor-agent
+- Repo: https://github.com/Open-Automation-Hub/A001-resume-tailor-agent
