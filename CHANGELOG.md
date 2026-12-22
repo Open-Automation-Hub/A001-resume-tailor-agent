@@ -2,6 +2,11 @@
 
 Newest first. Versions follow [Semantic Versioning](https://semver.org): vMAJOR.MINOR.PATCH.
 
+## v1.0.3 (2026-12-22)
+
+### Fixed
+- `.gitignore` now also ignores token, key and credential files, so your own tokens and API keys can't be committed by mistake.
+
 ## v1.0.2 (2026-12-22)
 
 ### Changed

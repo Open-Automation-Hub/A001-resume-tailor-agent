@@ -16,3 +16,8 @@ CLAUDE.local.md
 .claude/settings.local.json
 .claude/worktrees/
 ~$*.xlsx
+
+# secrets (the push guard also blocks these)
+*token*
+*.key
+credentials*.json
