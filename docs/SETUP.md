@@ -11,7 +11,7 @@ For any student whose school posts jobs on Workday, on a Mac. You don't need to 
 ## Steps
 1. **Get the code.** In Terminal:
    ```bash
-   git clone https://github.com/kalp1patel/resume-tailor-agent.git ~/resume-tailor-agent
+   git clone https://github.com/Open-Automation-Hub/resume-tailor-agent.git ~/resume-tailor-agent
    ```
 2. **Open it in Claude.** Claude desktop app → Code tab → choose the folder `resume-tailor-agent`.
 3. **Say:** `Set me up` (or type `/setting-up-profile`). Claude will:

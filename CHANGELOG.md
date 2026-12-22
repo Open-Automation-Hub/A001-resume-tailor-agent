@@ -2,6 +2,12 @@
 
 Newest first. Versions follow [Semantic Versioning](https://semver.org): vMAJOR.MINOR.PATCH.
 
+## v1.0.1 (2026-12-22)
+
+### Changed
+- The repo moved to the Open-Automation-Hub organization. Clone links updated; old links redirect.
+- Works with any school on Workday: school, student ID label, campus and Workday links come from your profile.
+
 ## v1.0.0 (2026-12-22)
 
 First tagged release.

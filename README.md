@@ -41,7 +41,7 @@ flowchart LR
 Needs a Mac, Google Chrome, Python 3 and the Claude desktop app.
 
 ```bash
-git clone https://github.com/kalp1patel/resume-tailor-agent.git
+git clone https://github.com/Open-Automation-Hub/resume-tailor-agent.git
 ```
 
 Open the folder in Claude Code and say **"Set me up"**. Claude installs everything, reads your resume, and asks a few button questions (including your school's Workday links). Full guide: [docs/SETUP.md](docs/SETUP.md).
