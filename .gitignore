@@ -1,0 +1,18 @@
+# Personal data: never commit
+profile/
+data/*
+!data/.gitkeep
+resumes/*
+!resumes/.gitkeep
+
+# Local environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/worktrees/
+~$*.xlsx

@@ -1,0 +1,32 @@
+{
+  "name": "Alex_Example_Resume_Library_Desk_Assistant",
+  "sections": [
+    {"heading": "EDUCATION", "entries": [
+      {"parts": ["Example University", "MS in Example Program"], "extra": "GPA: 3.7/4.0", "date": "Expected May 2027"},
+      {"parts": ["Example University", "BS in Example Field"], "date": "May 2025"}
+    ]},
+    {"heading": "EXPERIENCE", "entries": [
+      {"parts": ["Example Company", "Operations Intern"], "date": "Jun 2024 – Aug 2024",
+       "sub": "Your City, ST",
+       "bullets": [
+         "Answered 30+ customer questions a day by phone and email, following written service procedures.",
+         "Kept a shared inventory sheet of 500+ items accurate, so the team could find stock quickly.",
+         "Trained 3 new interns on the check-in process and wrote a one-page guide they still use."
+       ]},
+      {"parts": ["Campus Cafe", "Shift Lead"], "date": "Sep 2022 – May 2024",
+       "sub": "Example City",
+       "bullets": [
+         "Opened and closed the cafe 3 days a week, handling cash and the closing checklist.",
+         "Scheduled 8 student workers each week around class times."
+       ]}
+    ]},
+    {"heading": "LEADERSHIP & ACTIVITIES", "entries": [
+      {"parts": ["Example Student Club", "Events Coordinator"], "date": "2023 – 2024",
+       "bullets": ["Planned 6 events for 100+ students, booking rooms and managing sign-ups."]}
+    ]},
+    {"heading": "SKILLS", "skills": [
+      ["Tools", "Microsoft 365, Excel, Google Workspace"],
+      ["Service", "Customer service, scheduling, front-desk procedures"]
+    ]}
+  ]
+}

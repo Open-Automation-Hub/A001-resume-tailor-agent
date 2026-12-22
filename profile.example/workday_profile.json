@@ -1,0 +1,11 @@
+{
+ "_note": "What Workday's 'My Experience' step should show. spec_index = position of this job in the EXPERIENCE section of each tailored resume spec (its bullets become the role description). Dates are [MM, YYYY].",
+ "work": [
+  {"title": "Operations Intern", "company": "Example Company", "location": "Your City, ST", "from": ["06", "2024"], "to": ["08", "2024"], "current": false, "spec_index": 0},
+  {"title": "Shift Lead", "company": "Campus Cafe", "location": "Example City", "from": ["09", "2022"], "to": ["05", "2024"], "current": false, "spec_index": 1}
+ ],
+ "education": [
+  {"school": "Example University", "degree": "MS", "field": "Example Program", "gpa": "3.7", "from": "2025", "to": "2027", "from_month": "09", "to_month": "05"},
+  {"school": "Example University", "degree": "BS", "field": "Example Field", "gpa": "", "from": "2021", "to": "2025", "from_month": "08", "to_month": "05"}
+ ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Alex Example",
+  "email": "alex@example.com",
+  "phone": "(555) 555-0100",
+  "city": "Your City, ST",
+  "linkedin": "linkedin.com/in/your-handle",
+  "school": "Example University",
+  "student_id": "000000000",
+  "student_id_label": "Student ID",
+  "program": "MS in Example Program",
+  "expected_graduation": "05/31/2027",
+  "campus": "Main Campus",
+  "work_study": "No",
+  "worked_at_postsecondary": "No",
+  "signature": ["Alex Example", "MS in Example Program, Example University", "(555) 555-0100"],
+  "workday_home": "https://www.myworkday.com/<your-school>/d/home.htmld",
+  "workday_jobs_url": "<paste the URL of your school's Find Student Jobs page>",
+  "availability_line": "I'm available up to 20 hours a week, including evenings and weekends, and can start January 4, 2027.",
+  "eeo": {
+    "gender": "I do not wish to answer",
+    "hispanic_or_latino": "I do not wish to answer",
+    "ethnicity_starts_with": "I do not wish to answer",
+    "veteran": "I DO NOT WISH TO SELF-IDENTIFY",
+    "disability_label_starts_with": "I do not want to answer"
+  },
+  "followup_hour": "09:00",
+  "widget_artifact_slug": ""
+}

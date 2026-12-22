@@ -1,0 +1,3 @@
+{"autopilot": false,
+ "rule": "Ask the user before EVERY submission (AskUserQuestion, label 'Q n of N'). Options in this order: Approve & submit / I'll check first / Skip this job / Autopilot (LAST option). Choosing Autopilot submits this one AND sets autopilot=true: later applications and their forms are submitted without asking, each listed in a one-line summary. The user turns it off by saying so; then set autopilot=false.",
+ "set_on": null}
